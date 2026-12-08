@@ -1,0 +1,47 @@
+.search-page-list {
+  scroll-padding-block-start: 46px;
+}
+
+.search-page-title {
+  margin: 0;
+  font-weight: normal;
+}
+
+.search-page-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  padding-inline-end: 8px;
+  background: #11141e;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.search-page-buttons {
+  display: flex;
+  gap: 4px;
+}
+
+.search-page-buttons button {
+  min-width: 44px;
+  min-height: 44px;
+  white-space: nowrap;
+}
+
+.search-page-buttons button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.search :is(.search-page-title, .search-row, .search-page-buttons button):focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -2px;
+}
+
+.search .search-row .sr-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

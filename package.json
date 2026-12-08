@@ -1,0 +1,55 @@
+{
+  "name": "chinese-calligraphy-cloud-public",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "中国书法云 — 基于诗云原版渲染与漫游系统的书法内容版本",
+  "homepage": "",
+  "license": "SEE LICENSE IN LICENSE-SHIYUN",
+  "author": "Cohenjikan (https://cohenjikan.com)",
+  "keywords": [
+    "poetry",
+    "chinese-poetry",
+    "three.js",
+    "webgl",
+    "react-three-fiber",
+    "generative",
+    "library-of-babel",
+    "visualization",
+    "诗云"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.0.1",
+    "@react-three/drei": "^9.114.3",
+    "@react-three/fiber": "^8.17.10",
+    "@react-three/postprocessing": "^2.19.1",
+    "jose": "^6.2.12",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zod": "^4.6.6",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.0",
+    "@types/node": "^25.9.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@types/react-test-renderer": "^18.3.1",
+    "@types/three": "^0.169.0",
+    "@vitejs/plugin-react": "^6.0.2",
+    "opencc-js": "^1.3.1",
+    "pinyin-pro": "^3.28.1",
+    "react-test-renderer": "^18.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.6.3",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}

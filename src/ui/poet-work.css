@@ -1,0 +1,134 @@
+.pi-row.calligraphy-work-row {
+  align-items: center;
+  flex-wrap: wrap;
+  cursor: default;
+}
+
+.calligraphy-work-toggle {
+  display: flex;
+  flex: 1 1 100px;
+  align-items: flex-start;
+  gap: 7px;
+  min-width: 0;
+  border: 0;
+  padding: 4px 0;
+  color: inherit;
+  background: transparent;
+  text-align: left;
+  cursor: pointer;
+}
+
+.calligraphy-work-toggle:hover .pi-title {
+  color: var(--fg);
+}
+
+.calligraphy-work-toggle:focus-visible,
+.calligraphy-work-row > button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.pi-detail.calligraphy-work-detail {
+  animation: calligraphy-detail-open 140ms ease-out;
+}
+
+@keyframes calligraphy-detail-open {
+  from { opacity: 0; }
+}
+
+@media (max-width: 600px) {
+  .pi-row.calligraphy-work-row {
+    gap: 5px 7px;
+  }
+
+  .calligraphy-work-toggle {
+    flex-basis: calc(100% - 72px);
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .calligraphy-work-row .pi-caret {
+    margin-top: 0;
+  }
+
+  .calligraphy-work-row > button:not(.calligraphy-work-toggle) {
+    min-height: 44px;
+    padding-inline: 10px;
+  }
+
+  .pi-detail.calligraphy-work-detail {
+    padding-inline: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pi-detail.calligraphy-work-detail {
+    animation: none;
+  }
+}
+
+.poem-hover.calligraphy-hover {
+  box-sizing: border-box;
+  left: var(--label-left);
+  width: max-content;
+  max-width: min(20rem, calc(100vw - 16px));
+  transform: translateX(min(0px, calc(100vw - var(--label-left) - 100% - 8px)));
+  padding: 6px 10px;
+  line-height: 1.5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  background: rgba(10, 13, 23, 0.95);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.calligraphy-hover-title {
+  text-wrap: pretty;
+}
+
+.calligraphy-hover .sr-meta {
+  white-space: normal;
+}
+
+.sheet-peek.calligraphy-peek {
+  padding: 5px 6px 5px 14px;
+  gap: 4px;
+  cursor: default;
+}
+
+.calligraphy-peek-open {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  padding: 2px 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.calligraphy-peek-text {
+  flex: 1;
+  display: grid;
+  min-width: 0;
+}
+
+.calligraphy-peek-text .peek-label {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.calligraphy-peek .peek-x {
+  width: 44px;
+  min-height: 44px;
+}
+
+.calligraphy-peek button:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+  border-radius: 4px;
+}

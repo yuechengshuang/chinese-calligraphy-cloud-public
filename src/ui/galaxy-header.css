@@ -1,0 +1,145 @@
+.galaxy-header.hud-top {
+  --panel: rgba(12, 15, 23, .94);
+  --edge: rgba(204, 184, 150, .24);
+  gap: 8px 12px;
+  padding: calc(12px + env(safe-area-inset-top)) max(16px, env(safe-area-inset-right)) 8px max(16px, env(safe-area-inset-left));
+  flex-wrap: wrap;
+}
+.galaxy-header .title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-inline-end: 4px;
+  white-space: nowrap;
+  line-height: 1.2;
+  text-shadow: 0 1px 5px #03040a, 0 1px 12px #03040a;
+}
+.galaxy-brand-name { display: grid; gap: 2px; }
+.galaxy-header .title-en {
+  margin: 0;
+  font: 9px/1.35 system-ui, sans-serif;
+  letter-spacing: .14em;
+  color: #d3c9bb;
+}
+.galaxy-brand-orbit {
+  position: relative;
+  width: 27px;
+  height: 27px;
+  border: 1px solid #ad9771;
+  border-radius: 50%;
+  transform: rotate(-32deg);
+  background: radial-gradient(circle at 50% 50%, #fff3cb 0 1.5px, transparent 2px), #14151ce8;
+}
+.galaxy-brand-orbit::before {
+  content: "";
+  position: absolute;
+  inset: 8px -4px;
+  border: 1px solid #c3a26b;
+  border-radius: 50%;
+}
+.galaxy-tools, .galaxy-navigation {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  border: 1px solid var(--edge);
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 3px;
+}
+.galaxy-header .seg { border: 0; border-radius: 0; background: transparent; }
+.galaxy-tools .galaxy-quality {
+  padding-inline-start: 4px;
+  border-inline-start: 1px solid var(--edge);
+}
+.galaxy-header :is(.filter, .seg-btn) {
+  margin: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #d5d0c6;
+  min-height: 34px;
+  padding: 5px 10px;
+  white-space: nowrap;
+}
+.galaxy-header button:hover { color: #fff0cd; background: #2b2928; }
+.galaxy-header :is(.filter.on, .seg-btn.on, [aria-expanded="true"].galaxy-tool-toggle) {
+  color: #ffe2a4;
+  background: #393125;
+}
+.galaxy-header button:focus-visible {
+  outline: 2px solid #edca8a;
+  outline-offset: -2px;
+}
+.galaxy-header .galaxy-tool-toggle { display: none; }
+.galaxy-header .stat { font-variant-numeric: tabular-nums; text-shadow: 0 1px 6px #03040a; }
+@media (max-width: 960px) {
+  .galaxy-header.hud-top { justify-content: space-between; gap: 5px; }
+  .galaxy-header .galaxy-tool-toggle { display: inline-block; }
+  .galaxy-header .galaxy-tools { display: none; }
+  .galaxy-header .galaxy-tools.is-open {
+    display: flex;
+    order: 3;
+    flex-wrap: wrap;
+    width: fit-content;
+    max-width: 100%;
+  }
+  .galaxy-header .stat { display: none; }
+  .galaxy-header .galaxy-navigation { margin-inline-start: auto; }
+  .galaxy-header .galaxy-tools.is-open { margin-inline-end: auto; }
+}
+@media (max-width: 600px) {
+  .galaxy-header.hud-top {
+    padding: calc(6px + env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) 2px max(8px, env(safe-area-inset-left));
+  }
+  .galaxy-header .title { gap: 6px; margin: 0; font-size: 16px; letter-spacing: .07em; }
+  .galaxy-brand-orbit { width: 20px; height: 20px; }
+  .galaxy-brand-orbit::before { inset: 6px -3px; }
+  .galaxy-header .title-en { display: none; }
+  .galaxy-header :is(.seg-btn, .filter) { min-height: 44px; padding: 5px 8px; }
+  .galaxy-header .galaxy-navigation { padding: 0 2px; }
+}
+
+@media (max-width: 1200px) {
+  .galaxy-header .stat { display: none; }
+}
+.galaxy-header .title { cursor: pointer; }
+.galaxy-header .seg { overflow: visible; }
+.search .search-tabs {
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(204, 184, 150, .24);
+  border-radius: 12px;
+  background: rgba(12, 15, 23, .94);
+}
+.search .stab {
+  min-height: 32px;
+  color: #d5d0c6;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+}
+.search .stab.on {
+  color: #ffe2a4;
+  background: #393125;
+}
+.search .stab:focus-visible { outline: 2px solid #edca8a; outline-offset: -2px; }
+@media (max-width: 600px) {
+  .search .stab { min-height: 44px; }
+  .galaxy-tools .galaxy-quality { padding-inline-start: 0; border: 0; }
+}
+
+.galaxy-header .galaxy-catalog-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 44px;
+  font: 13px/1.25 system-ui, sans-serif;
+  text-decoration: none;
+  color: #ffe2a4;
+}
+.galaxy-catalog-link:is(:hover, :focus-visible) { background: #393125; }
+.galaxy-catalog-link:focus-visible { outline: 2px solid #edca8a; outline-offset: -2px; }
+@media (max-width: 360px) {
+  .galaxy-header .galaxy-brand-orbit { display: none; }
+}

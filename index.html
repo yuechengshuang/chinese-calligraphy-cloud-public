@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>中国书法云 · Chinese Calligraphy Cloud</title>
+    <meta name="description" content="书法家是星团，书法作品是星点。漫游中国书法宇宙。" />
+    <link rel="icon" href="data:," />
+    <meta name="theme-color" content="#07080f" />
+
+
+    <!-- share preview (OG/Twitter). __OG_ORIGIN__ is replaced at build time from VITE_SITE_ORIGIN
+         (vite.config.ts) — unset it falls back to a root-relative path, which most CN apps and
+         Telegram resolve; set it before deploy so Facebook/X also get an absolute URL. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="中国书法云 · Chinese Calligraphy Cloud" />
+    <meta property="og:title" content="中国书法云 · Chinese Calligraphy Cloud" />
+    <meta property="og:description" content="漫游书法家星团，点击作品星点，欣赏中国书法。" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="中国书法云 · Chinese Calligraphy Cloud" />
+    <meta name="twitter:description" content="书法家星团与书法作品星点。" />
+
+  </head>
+  <body>
+    <div id="root">
+      <noscript><p style="padding: 24px; text-align: center">请启用 JavaScript 来浏览中国书法云的作品目录和星图。</p></noscript>
+    </div>
+    <script>
+      // Use ES5 so browsers too old to parse the application can still display a message.
+      (function () {
+        var msg = typeof BigInt === "undefined"
+          ? "你的浏览器过旧，无法运行中国书法云。请换用较新的 Chrome / Edge / Safari / Firefox。"
+          : null;
+        if (msg) {
+          window.__SHIYUN_UNSUPPORTED__ = true;
+          document.getElementById("root").innerHTML =
+            '<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;background:#07080f;color:#d8c89a;font-family:serif;padding:24px;text-align:center">' +
+            '<div style="font-size:34px;letter-spacing:.3em;margin-bottom:18px">中国书法云</div>' +
+            '<div style="font-size:14px;line-height:1.8;max-width:30em;color:#b9c2d6">' + msg + "</div></div>";
+        }
+      })();
+    </script>
+    <script>if(!location.search){history.replaceState(null,"","?view=catalog"+location.hash);}</script>
+    <script type="module" src="/src/main.tsx"></script>
+
+  </body>
+</html>

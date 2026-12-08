@@ -1,0 +1,112 @@
+[
+  {
+    "id": "lanting",
+    "slug": "lanting",
+    "title": "兰亭序",
+    "alternateTitles": [
+      "兰亭集序"
+    ],
+    "artist": "王羲之",
+    "artistAttribution": "traditional",
+    "dynasty": "晋",
+    "period": "东晋",
+    "dateDisplay": "约公元 353 年（作品）；示例为后世摹本",
+    "dateStart": 353,
+    "dateEnd": 353,
+    "dateCertainty": "circa",
+    "primaryStyle": "行书",
+    "secondaryStyles": [],
+    "styleTags": [],
+    "form": "handscroll",
+    "material": null,
+    "dimensions": null,
+    "workIdentity": {
+      "originalStatus": "unknown",
+      "note": "示例为传世摹本，不是王羲之原迹。"
+    },
+    "currentHoldingInstitution": null,
+    "accessionNumber": null,
+    "description": "公开源码版附带的目录示例。完整版可切换传本、查看高清图像和来源。",
+    "story": null,
+    "transcription": null,
+    "notes": [],
+    "sources": [
+      {
+        "title": "中国书法云 · 兰亭序（资料来源与图片权利）",
+        "url": "https://chinese--calligraphy-animation.pages.dev/?view=catalog#p=work:lanting",
+        "accessedAt": "2026-12-08",
+        "supports": [
+          "传本信息",
+          "示例图来源"
+        ]
+      }
+    ],
+    "imageSources": [],
+    "rights": {
+      "source": "Wikimedia Commons / 中国书法云条目",
+      "sourceURL": "https://chinese--calligraphy-animation.pages.dev/?view=catalog#p=work:lanting",
+      "institution": null,
+      "license": "Public Domain",
+      "rightsStatement": "神龙本示例缩略图，依中国书法云所载图像许可。",
+      "attribution": "传冯承素摹《兰亭序》（神龙本）；Wikimedia Commons / Public Domain",
+      "downloadDate": "2026-12-08"
+    },
+    "featured": true,
+    "importance": 3,
+    "tags": [],
+    "witnesses": [
+      {
+        "id": "feng",
+        "name": "神龙本 · 传冯承素摹",
+        "type": "copy",
+        "dateDisplay": "唐代摹本",
+        "artistAttribution": "attributed",
+        "institution": null,
+        "accessionNumber": null,
+        "notes": "公开版仅收录公有领域缩略图。",
+        "imageSources": [
+          {
+            "id": "lanting-feng-demo",
+            "type": "local",
+            "url": "/images/lanting-feng-thumb.webp",
+            "thumbnail": "/images/lanting-feng-thumb.webp",
+            "width": 480,
+            "height": 157,
+            "iiifManifest": null,
+            "alt": "《兰亭序》神龙本示例缩略图",
+            "rights": {
+              "source": "Wikimedia Commons / 中国书法云条目",
+              "sourceURL": "https://chinese--calligraphy-animation.pages.dev/?view=catalog#p=work:lanting",
+              "institution": null,
+              "license": "Public Domain",
+              "rightsStatement": "神龙本示例缩略图，依中国书法云所载图像许可。",
+              "attribution": "传冯承素摹《兰亭序》（神龙本）；Wikimedia Commons / Public Domain",
+              "downloadDate": "2026-12-08"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "title": "中国书法云 · 兰亭序（资料来源与图片权利）",
+            "url": "https://chinese--calligraphy-animation.pages.dev/?view=catalog#p=work:lanting",
+            "accessedAt": "2026-12-08",
+            "supports": [
+              "传本信息",
+              "示例图来源"
+            ]
+          }
+        ],
+        "rights": {
+          "source": "Wikimedia Commons / 中国书法云条目",
+          "sourceURL": "https://chinese--calligraphy-animation.pages.dev/?view=catalog#p=work:lanting",
+          "institution": null,
+          "license": "Public Domain",
+          "rightsStatement": "神龙本示例缩略图，依中国书法云所载图像许可。",
+          "attribution": "传冯承素摹《兰亭序》（神龙本）；Wikimedia Commons / Public Domain",
+          "downloadDate": "2026-12-08"
+        }
+      }
+    ],
+    "verification": "partial"
+  }
+]
